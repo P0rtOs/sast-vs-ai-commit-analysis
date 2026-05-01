@@ -1,0 +1,14 @@
+{
+  "name": "sast-vs-ai-commit-analysis",
+  "version": "0.1.0",
+  "description": "Diploma project for comparing SAST tools and AI LLMs on commit analysis.",
+  "type": "module",
+  "main": "src/database/index.js",
+  "scripts": {
+    "db:init": "node src/scripts/init-db.js"
+  },
+  "dependencies": {
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  }
+}
